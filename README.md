@@ -3,15 +3,13 @@
 <img src="./assets/header-dark.svg#gh-dark-mode-only" alt="Jemshit Bahadurow — Backend Developer" width="100%" />
 <img src="./assets/header-light.svg#gh-light-mode-only" alt="Jemshit Bahadurow — Backend Developer" width="100%" />
 
-<br/><br/>
-
-<a href="https://raw.githubusercontent.com/Jemsit0300/Jemsit0300/main/Jemshit_Bahadurow_CV.pdf"><img src="./assets/ui/btn-download.svg" alt="Download CV" height="36"/></a>
-&nbsp;&nbsp;
-<a href="mailto:jemshitbahadurow3@gmail.com"><img src="./assets/ui/btn-email.svg" alt="Email" height="36"/></a>
+<p>
+  <a href="https://raw.githubusercontent.com/Jemsit0300/Jemsit0300/main/Jemshit_Bahadurow_CV.pdf"><img src="./assets/ui/btn-download.svg" alt="Download CV" height="28"/></a>
+  &nbsp;
+  <a href="mailto:jemshitbahadurow3@gmail.com"><img src="./assets/ui/btn-email.svg" alt="Email" height="28"/></a>
+</p>
 
 </div>
-
-<br/>
 
 ### About
 
@@ -24,7 +22,6 @@ Backend Developer focused on **Python**, **Django**, and **Django REST Framework
 
 <details>
 <summary><b>📄 Preview 1-Page CV (click to expand)</b></summary>
-<br/>
 <div align="center">
   <a href="https://jemsit0300.github.io/Jemsit0300/Jemshit_Bahadurow_CV.pdf">
     <img src="./assets/cv-preview.png" alt="Jemshit Bahadurow CV Preview" width="88%" />
@@ -32,14 +29,10 @@ Backend Developer focused on **Python**, **Django**, and **Django REST Framework
 </div>
 </details>
 
-<br/>
-
 ### Tech Stack
 
 <img src="./assets/ui/stack-dark.svg#gh-dark-mode-only" alt="Tech Stack" width="100%" />
 <img src="./assets/ui/stack-light.svg#gh-light-mode-only" alt="Tech Stack" width="100%" />
-
-<br/>
 
 ---
 
