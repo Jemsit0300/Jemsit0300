@@ -5,11 +5,9 @@
 
 <br/><br/>
 
-<a href="https://jemsit0300.github.io/Jemsit0300/Jemshit_Bahadurow_CV.pdf"><img src="./assets/ui/btn-view-dark.svg#gh-dark-mode-only" alt="View CV (PDF)" height="32"/><img src="./assets/ui/btn-view-light.svg#gh-light-mode-only" alt="View CV (PDF)" height="32"/></a>
-&nbsp;
-<a href="https://raw.githubusercontent.com/Jemsit0300/Jemsit0300/main/Jemshit_Bahadurow_CV.pdf"><img src="./assets/ui/btn-dl-dark.svg#gh-dark-mode-only" alt="Download CV" height="32"/><img src="./assets/ui/btn-dl-light.svg#gh-light-mode-only" alt="Download CV" height="32"/></a>
-&nbsp;
-<a href="mailto:jemshitbahadurow3@gmail.com"><img src="./assets/ui/btn-email-dark.svg#gh-dark-mode-only" alt="Email" height="32"/><img src="./assets/ui/btn-email-light.svg#gh-light-mode-only" alt="Email" height="32"/></a>
+<a href="https://raw.githubusercontent.com/Jemsit0300/Jemsit0300/main/Jemshit_Bahadurow_CV.pdf"><img src="./assets/ui/btn-download.svg" alt="Download CV" height="36"/></a>
+&nbsp;&nbsp;
+<a href="mailto:jemshitbahadurow3@gmail.com"><img src="./assets/ui/btn-email.svg" alt="Email" height="36"/></a>
 
 </div>
 
