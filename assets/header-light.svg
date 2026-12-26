@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Jemshit Bahadurow — Backend Developer">
+  <defs>
+    <linearGradient id="bgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F9FAFB"/>
+      <stop offset="100%" stop-color="#FFF7F4"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="88%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#D97757" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C85A38"/>
+      <stop offset="100%" stop-color="#E5987E" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="gridL" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0F172A" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="189" rx="14" fill="url(#bgL)" stroke="#D8DEE4" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="188" rx="13" fill="url(#gridL)"/>
+  <rect x="1" y="1" width="898" height="188" rx="13" fill="url(#glowL)"/>
+  <rect x="34" y="34" width="3.5" height="122" rx="2" fill="url(#accentL)"/>
+
+  <text x="54" y="54" fill="#C85A38" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="1.2">~/jemshit-bahadurow  ·  turkmenistan</text>
+  <text x="54" y="102" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Jemshit Bahadurow</text>
+  <text x="54" y="132" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Backend Developer  —  Python · Django · DRF · PostgreSQL · DevOps</text>
+
+  <circle cx="60" cy="154" r="3.8" fill="#16A34A"/>
+  <text x="72" y="158" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Production APIs · Multi-Server Linux/Docker · OAuth 2.0 · CI/CD · QA</text>
+</svg>
