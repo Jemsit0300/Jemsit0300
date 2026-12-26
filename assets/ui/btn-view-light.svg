@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="125.25" height="28" role="img" aria-label="VIEW CV (PDF)"><title>VIEW CV (PDF)</title><g shape-rendering="crispEdges"><rect width="125.25" height="28" fill="#c85a38"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><text transform="scale(.1)" x="626.25" y="175" textLength="1012.5" font-weight="bold">VIEW CV (PDF)</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 36" width="152" height="36" role="img" aria-label="View CV (PDF)">
+  <rect x="0.75" y="0.75" width="150.5" height="34.5" rx="9" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.2"/>
+  <g transform="translate(15, 10)" fill="#FFFFFF"><path d="M3 1.5A1.5 1.5 0 0 1 4.5 0h5.38a1.5 1.5 0 0 1 1.06.44l2.62 2.62A1.5 1.5 0 0 1 14 4.12V14.5A1.5 1.5 0 0 1 12.5 16h-8A1.5 1.5 0 0 1 3 14.5v-13zm2 5a.75.75 0 0 0 0 1.5h6a.75.75 0 0 0 0-1.5H5zm0 3.5a.75.75 0 0 0 0 1.5h4a.75.75 0 0 0 0-1.5H5z"/></g>
+  <text x="85.0" y="22.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">View CV (PDF)</text>
+</svg>
